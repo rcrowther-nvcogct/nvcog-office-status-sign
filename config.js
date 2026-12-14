@@ -1,7 +1,7 @@
 // Replace with the Firebase web app configuration from Firebase Console.
 export const firebaseConfig = {
-  apiKey: "REPLACE_ME", authDomain: "REPLACE_ME", projectId: "REPLACE_ME",
-  appId: "REPLACE_ME"
+  apiKey: "AIzaSyAOEv_2XzQ8LHUcF_ZndzTuFLMm3hVXuPM", authDomain: "nvcog-office-sign.firebaseapp.com", projectId: "nvcog-office-sign",
+  appId: "1:121989607277:web:01e1116a6daac9b638f464"
 };
 // Replace with your Google sign-in account's Firebase Authentication UID.
 export const authorizedUid = "REPLACE_WITH_AUTH_UID";
