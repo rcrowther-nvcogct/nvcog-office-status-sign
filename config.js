@@ -4,4 +4,4 @@ export const firebaseConfig = {
   appId: "1:121989607277:web:01e1116a6daac9b638f464"
 };
 // Replace with your Google sign-in account's Firebase Authentication UID.
-export const authorizedUid = "REPLACE_WITH_AUTH_UID";
+export const authorizedUid = "mI2OHnuDy7cX1mPn1FFaipcR6Cv2";
