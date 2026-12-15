@@ -7,3 +7,15 @@
   object-fit: contain;
   object-position: left center;
 }
+/* Office sign: white background with black text */
+
+.identity {
+    background-color: #FFFFFF;
+    color: #000000;
+}
+
+.identity .name,
+.identity .title,
+.identity .brand {
+    color: #000000;
+}
